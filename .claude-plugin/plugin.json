@@ -1,0 +1,13 @@
+{
+  "name": "dracula-theme",
+  "displayName": "Dracula Theme",
+  "version": "1.0.0",
+  "description": "Dracula color theme for the Claude Code CLI",
+  "author": {
+    "name": "Michael Alexander"
+  },
+  "homepage": "https://github.com/beefsack/claude-code-cli-dracula-theme",
+  "repository": "https://github.com/beefsack/claude-code-cli-dracula-theme",
+  "license": "MIT",
+  "keywords": ["theme", "dracula", "color-scheme"]
+}

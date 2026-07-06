@@ -1,0 +1,19 @@
+{
+  "name": "dracula-theme",
+  "description": "Dracula color theme for the Claude Code CLI",
+  "owner": {
+    "name": "Michael Alexander"
+  },
+  "plugins": [
+    {
+      "name": "dracula-theme",
+      "source": "./",
+      "description": "Dracula color theme for the Claude Code CLI",
+      "version": "1.0.0",
+      "author": {
+        "name": "Michael Alexander"
+      },
+      "license": "MIT"
+    }
+  ]
+}
